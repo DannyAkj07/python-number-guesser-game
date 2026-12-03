@@ -53,3 +53,6 @@ Allow the player to play multiple rounds and track their best score across all r
 
 ## Skills Practiced
 random module, while loop control flow, conditional branching (if/elif/else), input validation with try/except, attempt counter management, difficulty scaling logic, scoring algorithms, and multiplayer turn-based state management.
+
+## Credits & Collaboration
+Built collaboratively as a 3-person team project during the Learn2Earn Software Engineering Fellowship.
